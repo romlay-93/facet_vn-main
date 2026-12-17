@@ -1,0 +1,15 @@
+"Clear All App Badges" = "Xóa toàn bộ badge ứng dụng";
+"Clears all Home Screen red notification badges." = "Xóa toàn bộ badge thông báo màu đỏ trên màn hình chính.";
+"All badges cleared. Refresh SpringBoard to apply (or force-restart if they don't clear)." = "Đã xóa tất cả badge. Làm mới SpringBoard để áp dụng (hoặc khởi động lại cưỡng chế nếu chúng không xóa).";
+"Could not reach the helper service: " = "Không thể kết nối đến dịch vụ trợ lý: ";
+"Could not obtain access: " = "Không thể nhận quyền truy cập: ";
+"Read/write failed: " = "Thao tác đọc/ghi thất bại: ";
+"applicationState.db not found." = "Không tìm thấy tệp applicationState.db.";
+"Refresh SpringBoard" = "Làm mới SpringBoard";
+"Reload the home screen to apply system changes" = "Tải lại màn hình chính để áp dụng các thay đổi hệ thống";
+"Clear Badges & Respring" = "Xóa badge & Làm mới SpringBoard";
+"Clears all Home Screen red badges and refreshes SpringBoard." = "Xóa tất cả badge màu đỏ trên màn hình chính và làm mới SpringBoard.";
+"Clears all badges or a single app's badge, then refreshes SpringBoard." = "Xóa tất cả badge hoặc badge của một ứng dụng duy nhất, sau đó làm mới SpringBoard.";
+"Leave empty to clear all apps." = "Để trống để xóa tất cả các ứng dụng.";
+"Clear badge for ${app} and respring" = "Xóa badge của ${app} và làm mới SpringBoard";
+"App" = "Ứng dụng";

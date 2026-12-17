@@ -93,6 +93,12 @@
 "Unknown" = "Unknown";
 "Unlocking files…" = "Unlocking files…";
 "Version" = "Version";
+"Version:" = "Version:";
+"Developed by" = "Developed by";
+"All rights reserved." = "All rights reserved.";
+"Version: %@ (%@)" = "Version: %@ (%@)";
+"Developed by %@" = "Developed by %@";
+"© %d %@. All rights reserved." = "© %d %@. All rights reserved.";
 "Wallet" = "Wallet";
 "Wallet Card Face" = "Wallet Card Face";
 "Welcome" = "Welcome";
@@ -489,6 +495,12 @@
 "C2PA provenance capture" = "C2PA provenance capture";
 "Embeds tamper-evident C2PA authenticity metadata into captured photos." = "Embeds tamper-evident C2PA authenticity metadata into captured photos.";
 "Orientation guide overlay" = "Orientation guide overlay";
+"License" = "License";
+"Credits" = "Credits";
+"Token copied to clipboard." = "Token copied to clipboard.";
+"Clipboard is empty." = "Clipboard is empty.";
+"Token imported and activated." = "Token imported and activated.";
+"Invalid or expired sandbox token." = "Invalid or expired sandbox token.";
 "Shows the Camera orientation overlay guide." = "Shows the Camera orientation overlay guide.";
 
 /* Safari Retail Switches */

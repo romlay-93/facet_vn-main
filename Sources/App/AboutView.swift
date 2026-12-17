@@ -67,11 +67,11 @@ struct AboutView: View {
     private var footer: some View {
         let year = Calendar.current.component(.year, from: .now)
         return VStack(spacing: 8) {
-            Text("Version: \(Brand.version) (\(Brand.build))")
+            Text(String(format: L("Version: %@ (%@)"), Brand.version, Brand.build))
                 .foregroundStyle(.secondary)
-            Text("Developed by \(Brand.developer)")
+            Text(String(format: L("Developed by %@"), Brand.developer))
                 .foregroundStyle(.secondary.opacity(0.7))
-            Text("© \(String(year)) \(Brand.developer). All rights reserved.")
+            Text(String(format: L("© %d %@. All rights reserved."), year, Brand.developer))
                 .foregroundStyle(.secondary.opacity(0.5))
         }
         .font(.caption)

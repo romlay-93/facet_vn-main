@@ -97,11 +97,7 @@ jobs:
           : > "$notes"
           printf 'English | [简体中文](https://github.com/huami1314/Facet/blob/%s/CHANGELOG_ZH-CN.md)\n\n' "$TAG" > "$notes"
           if [[ -f CHANGELOG.md ]]; then
-            awk -v ver="$version" '
-              $0 ~ "^## \\[" ver "\\]" { found = 1; next }
-              found && /^## \[/ { exit }
-              found { if (!started && $0 == "") next; started = 1; print }
-            ' CHANGELOG.md >> "$notes"
+            awk -v ver="$version" '$0 ~ "^## \\[" ver "\\]" { found = 1; next } found && /^## \[/ { exit } found { if (!started && $0 == "") next; started = 1; print }' CHANGELOG.md >> "$notes"
           fi
           if ! grep -q '^### ' "$notes"; then
             printf 'Facet %s\n' "$TAG" >> "$notes"

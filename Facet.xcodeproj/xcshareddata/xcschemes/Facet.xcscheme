@@ -19,12 +19,11 @@
                BlueprintIdentifier = "DC7521770DC7FDE92CC3BE30"
                BuildableName = "Facet.app"
                BlueprintName = "Facet"
-               ReferencedContainer = "container:Facet.xcodeproj">
-            </BuildableReference>
+               ReferencedContainer = "container:Facet.xcodeproj"/>
          </BuildActionEntry>
          <BuildActionEntry
             buildForTesting = "YES"
-            buildForRunning = "YES"
+            buildForRunning = "NO"
             buildForProfiling = "YES"
             buildForArchiving = "YES"
             buildForAnalyzing = "YES">
@@ -33,8 +32,7 @@
                BlueprintIdentifier = "62BD7B05E4AB06C4471C0EC7"
                BuildableName = "FacetWidgets.appex"
                BlueprintName = "FacetWidgets"
-               ReferencedContainer = "container:Facet.xcodeproj">
-            </BuildableReference>
+               ReferencedContainer = "container:Facet.xcodeproj"/>
          </BuildActionEntry>
       </BuildActionEntries>
    </BuildAction>
@@ -50,8 +48,7 @@
             BlueprintIdentifier = "DC7521770DC7FDE92CC3BE30"
             BuildableName = "Facet.app"
             BlueprintName = "Facet"
-            ReferencedContainer = "container:Facet.xcodeproj">
-         </BuildableReference>
+            ReferencedContainer = "container:Facet.xcodeproj"/>
       </MacroExpansion>
       <Testables>
       </Testables>
@@ -73,8 +70,7 @@
             BlueprintIdentifier = "DC7521770DC7FDE92CC3BE30"
             BuildableName = "Facet.app"
             BlueprintName = "Facet"
-            ReferencedContainer = "container:Facet.xcodeproj">
-         </BuildableReference>
+            ReferencedContainer = "container:Facet.xcodeproj"/>
       </BuildableProductRunnable>
    </LaunchAction>
    <ProfileAction
@@ -90,8 +86,7 @@
             BlueprintIdentifier = "DC7521770DC7FDE92CC3BE30"
             BuildableName = "Facet.app"
             BlueprintName = "Facet"
-            ReferencedContainer = "container:Facet.xcodeproj">
-         </BuildableReference>
+            ReferencedContainer = "container:Facet.xcodeproj"/>
       </BuildableProductRunnable>
    </ProfileAction>
    <AnalyzeAction
